@@ -6,10 +6,12 @@ system based on a CXL (Compute Express Link) open industry standard.
 
 This document describes the details of HMSDK with the sections below.
 
-- [HMSDK Design](HMSDK-Design): Describes the overall HMSDK architecture,
+- [HMSDK Design](HMSDK-v1.1-Design): Describes the overall HMSDK architecture,
   features, and how it works.
-- [User Guide](User-Guide): Describes how to install and use HMSDK.
-- [Performance Results](Performance-Results): Describes the performance of
+- User Guide: Describes how to install and use HMSDK.
+  - [HMSDK 1.1](HMSDK-v1.1-User-Guide): memory allocation management for heterogeneous memory systems
+  - [HMSDK 2.0](HMSDK-v2.0-User-Guide): 2-tier memory management based on memory access profiling and migration
+- [Performance Results](HMSDK-v1.1-Performance-Results): Describes the performance of
   the CXL memory system using HMSDK features.
 
 HMSDK enables the efficient use of CXL; Memory for capacity and bandwidth

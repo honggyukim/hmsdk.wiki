@@ -38,7 +38,7 @@ with interleaving policy based on the bandwidth ratio.
 
 ## 1.3. HMSDK Modules
 
-HMSDK consists of a memory allocator library (`libcemalloc.so`), customized `numactl`, 
+HMSDK consists of a memory allocator library (`libcemalloc.so`), customized `numactl`,
 `bwactl` for automatic bandwidth ratio calculation and linux kernel with our memory
 allocation policy.
 
