@@ -87,7 +87,13 @@ Please refer to the detail usage of `gen_config.py` at [Tools](./HMSDK-v2.0-User
 $ sudo ./damo/damo stop
 ```
 
-# 3. Tools (gen_config.py and damo)
+# 3. Tools (damo and gen_config.py)
+
+## damo
+
+Regarding the damo usage, please refer to [damo usage](https://github.com/awslabs/damo/blob/next/USAGE.md).
+
+## gen_config.py
 
 `gen_config.py` is a python script that can generate a proper damo config file
 for HMSDK 2-tier memory management scheme.
@@ -129,4 +135,3 @@ $ sudo ./tools/gen_config.py -d 0 1 -c 2 -g -o hmsdk.json
 ```
 Please note that `-d` and `-c` are short options of `--dram_nodes` and `--cxl_nodes`.
 
-Regarding the damo usage, please refer to [damo usage](https://github.com/awslabs/damo/blob/next/USAGE.md).
