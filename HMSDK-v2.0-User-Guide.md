@@ -79,7 +79,7 @@ $ sudo ./tools/gen_config.py -d DRAM_NODES [DRAM_NODES ...] -c CXL_NODES [CXL_NO
 # Start HMSDK 2.0 based on hmsdk.json.
 $ sudo ./damo/damo start hmsdk.json
 ```
-Please refer to the detail usage of `gen_config.py` at [Tools](./HMSDK-v2.0-User-Guide#3-tools-gen_configpy-and-damo) section below.
+Please refer to the detail usage of `gen_config.py` at [Tools](./HMSDK-v2.0-User-Guide#3-tools-damo-and-gen_configpy) section below.
 
 ## Stopping HMSDK 2.0
 
