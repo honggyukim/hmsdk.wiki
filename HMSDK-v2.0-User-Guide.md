@@ -76,6 +76,9 @@ have a proper configuration file.
 # The -d and -c options can receive multiple DRAM or CXL NUMA nodes.
 $ sudo ./tools/gen_config.py -d DRAM_NODES [DRAM_NODES ...] -c CXL_NODES [CXL_NODES ...] -o hmsdk.json
 
+# make sure cgroup2 is mounted under /sys/fs/cgroup, then create "hmsdk" directory below. 
+$ sudo mkdir -p /sys/fs/cgroup/hmsdk
+
 # Start HMSDK 2.0 based on hmsdk.json.
 $ sudo ./damo/damo start hmsdk.json
 ```
