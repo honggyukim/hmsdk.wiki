@@ -13,7 +13,7 @@ Our experimental setup consists of a NUMA node with local DRAM, and a NUMA node 
 
 The evaluation was done using redis, a widely used in-memory database, and [YCSB](https://github.com/brianfrankcooper/YCSB), a tool for generating memory access patterns. We used zipfian (`requestdistribution=zipfian`) and latest (`requestdistribution=latest`) distributions based on one of the core workloads of YCSB, [workloadc](https://github.com/brianfrankcooper/YCSB/blob/master/workloads/workloadc). To make memory usage higher and execution time longer, we set `recordcount=30000000` and `operationcount=5000000`.
 
-We assumed that there is enough amount of cold memory in datacenters as TMO[??] and TPP[??] papers mentioned. Therefore, we pre-allocate cold memory externally using `mmap` and `memset` before launching redis-server to simulate a real-world scenario where large amounts of cold data and memory pressure exist. 
+We assumed that there is enough amount of cold memory in datacenters as [TMO](https://dl.acm.org/doi/10.1145/3503222.3507731) and [TPP](https://dl.acm.org/doi/10.1145/3582016.3582063) papers mentioned. Therefore, we pre-allocate cold memory externally using `mmap` and `memset` before launching redis-server to simulate a real-world scenario where large amounts of cold data and memory pressure exist. 
 
 The evaluation sequence is as follows.
 
