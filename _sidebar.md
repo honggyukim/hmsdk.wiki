@@ -7,4 +7,5 @@
   - [set_mempolicy_node_weight syscall](set_mempolicy_node_weight)
 - 2-tier memory management (HMSDK v2.0)
   - [User Guide](HMSDK-v2.0-User-Guide)
+  - [Performance Results](HMSDK-v2.0-Performance-Results)
 - [CONTRIBUTORS](CONTRIBUTORS)
