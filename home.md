@@ -9,7 +9,7 @@ This document describes the details of HMSDK for HMSDK 1.1 and HMSDK 2.0.
 ## HMSDK 1.1
 
 HMSDK 1.1 focuses on capacity and bandwidth expansion in terms of memory
-allocation management as follows.
+allocation policy as follows.
 
 - [HMSDK Design](HMSDK-v1.1-Design): Describes the overall HMSDK architecture,
   features, and how it works.
