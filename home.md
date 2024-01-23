@@ -23,17 +23,6 @@ allocation management as follows.
 - A memory allocator for CXL memory - cemalloc (CXL expandable malloc).
 - A set of tools for HMSDK.
 
-
-HMSDK 1.1 enables the efficient use of CXL; Memory for capacity and bandwidth
-expansion.
-
-- CXL-aware Memory Allocator: Provides APIs for users to use CXL memory
-  efficiently.
-- Capacity Expander: Provides extended memory capacity with CXL memory.
-- Bandwidth Expander: Provides maximized memory bandwidth with CXL memory.
-
-![hmsdk_main_diagram](images/hmsdk_main_diagram.png)
-
 ## HMSDK 2.0
 
 HMSDK 2.0 focuses on 2-tier memory management based on memory access
