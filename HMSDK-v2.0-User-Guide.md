@@ -44,6 +44,7 @@ $ echo 'CONFIG_DAMON=y' >> /.config
 $ echo 'CONFIG_DAMON_VADDR=y' >> /.config
 $ echo 'CONFIG_DAMON_PADDR=y' >> /.config
 $ echo 'CONFIG_DAMON_SYSFS=y' >> /.config
+$ echo 'CONFIG_MEMCG=y' >> /.config
 $ make -j$(nproc)
 $ sudo make INSTALL_MOD_STRIP=1 modules_install
 $ sudo make install
@@ -77,6 +78,8 @@ have a proper configuration file.
 $ sudo ./tools/gen_config.py -d DRAM_NODES [DRAM_NODES ...] -c CXL_NODES [CXL_NODES ...] -o hmsdk.json
 
 # make sure cgroup2 is mounted under /sys/fs/cgroup, then create "hmsdk" directory below. 
+$ sudo mount -t cgroup2 none /sys/fs/cgroup
+$ echo '+memory' | sudo tee /sys/fs/cgroup/cgroup.subtree_control
 $ sudo mkdir -p /sys/fs/cgroup/hmsdk
 
 # Start HMSDK 2.0 based on hmsdk.json.
