@@ -134,7 +134,7 @@ $ sudo ./tools/gen_config.py --dram_nodes 0 1 --cxl_nodes 2 -o hmsdk.json
 Please note that the generated `hmsdk.json` contains cgroup filter under the
 cgroup name as "hmsdk" by default.
 
-If you want to apply HMSDK 2.0 globally, use -g/--global option when running
+If you want to apply HMSDK 2.0 globally, use `-g`/`--global` option when running
 `gen_config.py` as follows.
 ```
 $ sudo ./tools/gen_config.py -d 0 1 -c 2 -g -o hmsdk.json
