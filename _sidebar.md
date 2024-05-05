@@ -5,6 +5,7 @@
   - [Performance Results](HMSDK-v1.1-Performance-Results)
   - [mrange_node_weight syscall](mrange_node_weight)
   - [set_mempolicy_node_weight syscall](set_mempolicy_node_weight)
+  - [cemalloc (deprecated)](cemalloc)
 - 2-tier memory management (HMSDK 2.0)
   - [User Guide](HMSDK-v2.0-User-Guide)
   - [Performance Results](HMSDK-v2.0-Performance-Results)
