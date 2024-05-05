@@ -1,3 +1,5 @@
+# Design
+
 # 1. HMSDK Architecture
 
 HMSDK consists of APIs, libraries, kernel, and tools that make it easy to use
@@ -157,6 +159,8 @@ effect as adding memory channels.
 ![bw_aware_diagram](images/bw_aware_diagram.png)
 
 This document describes how to install and use HMSDK.
+
+# User Guide
 
 # 5. Installation
 
