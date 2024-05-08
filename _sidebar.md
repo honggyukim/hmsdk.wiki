@@ -6,4 +6,5 @@
   - [Performance Results](HMSDK-v2.0-Performance-Results)
 - heterogeneous allocation APIs (hmalloc)
   - [Design](hmalloc-design)
+  - [User Guide](hmalloc-user-guide) (draft)
 - [CONTRIBUTORS](CONTRIBUTORS)
